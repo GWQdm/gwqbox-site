@@ -9,24 +9,22 @@ GWQ 容器把系统镜像、容器运行时和远程桌面打包进一个纯色�
 
 ## 下载
 
-### Windows 10/11 x64
+Windows 10/11 x64 安装版 Setup（当前用户安装，无需管理员权限；不提供免安装版）：
 
-安装版 Setup（当前用户安装，无需管理员权限；不提供免安装版）：
+<https://aka.doubaocdn.com/s/SkTVqPQagn>
 
-<https://aka.doubaocdn.com/s/EushdZwp9Z>
+SHA256：`04b29f4a4c24a26b4384dfb7dd8e4faa761f2ae7611a3abc3924b8eef585958a`
 
-SHA256：`e55646018dfd8c93e62afa7ada98435d087354d56f00541eac3d9aaae9853e24`
-
-### 其他平台
+## 其他平台
 
 Linux x86_64：
 
-- deb：<https://aka.doubaocdn.com/s/Mv4VfBICIz>
-- tar.gz：<https://aka.doubaocdn.com/s/Q5Ln2k2dtp>
+- deb：<https://aka.doubaocdn.com/s/bUTV2zbVxu>
+- tar.gz：<https://aka.doubaocdn.com/s/DFIQ2MKggk>
 
-Android arm64：
+Android arm64 APK：
 
-- APK：<https://aka.doubaocdn.com/s/PLACEHOLDER_APK>
+<https://aka.doubaocdn.com/s/5mXZFIrnU9>
 
 所有平台都是安装包，不提供免安装压缩包。
 
