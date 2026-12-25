@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "latest": "1.1.0",
+  "notes": "GWQ 容器 1.1.0：\n1. 新增自动检查更新：打开应用检查一次，之后每 30 分钟检查；设置与关于页可手动检查。\n2. 新增更新弹窗：显示版本、更新说明与安装包大小，可「立即更新」「稍后」或「跳过此版本」。\n3. 更新包在软件内多线程下载，实时显示进度与速度，完成后可直接打开安装程序。\n4. Windows 改为安装版 Setup：当前用户安装、桌面与开始菜单快捷方式、标准卸载项。\n5. 发布官方网站，提供真实界面截图与安装包下载。",
+  "summary": "1.1.0 加入自动检查更新、更新弹窗与软件内高速下载，Windows 改为安装版 Setup，并上线官方网站。",
+  "pub_date": "2026-12-25",
+  "published": "2026-12-25",
+  "setup": "https://aka.doubaocdn.com/s/EushdZwp9Z",
+  "windows": "https://aka.doubaocdn.com/s/EushdZwp9Z",
+  "url": "https://aka.doubaocdn.com/s/EushdZwp9Z",
+  "size": 4509234,
+  "sha256": "e55646018dfd8c93e62afa7ada98435d087354d56f00541eac3d9aaae9853e24",
+  "force": false,
+  "site": "https://gwqdm.github.io/gwqbox-site/",
+  "downloadPage": "https://gwqdm.github.io/gwqbox-site/#download",
+  "updateSite": "https://gwqdm.github.io/gwqbox-site/"
+}
