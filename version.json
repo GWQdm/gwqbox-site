@@ -5,13 +5,13 @@
   "summary": "1.1.0 加入自动检查更新、更新弹窗与软件内高速下载，Windows 改为安装版 Setup，并上线官方网站。",
   "pub_date": "2026-12-25",
   "published": "2026-12-25",
-  "setup": "https://aka.doubaocdn.com/s/EushdZwp9Z",
-  "windows": "https://aka.doubaocdn.com/s/EushdZwp9Z",
-  "url": "https://aka.doubaocdn.com/s/EushdZwp9Z",
-  "size": 4509234,
-  "sha256": "e55646018dfd8c93e62afa7ada98435d087354d56f00541eac3d9aaae9853e24",
+  "setup": "https://aka.doubaocdn.com/s/SkTVqPQagn",
+  "windows": "https://aka.doubaocdn.com/s/SkTVqPQagn",
+  "url": "https://aka.doubaocdn.com/s/SkTVqPQagn",
+  "size": 4509427,
+  "sha256": "04b29f4a4c24a26b4384dfb7dd8e4faa761f2ae7611a3abc3924b8eef585958a",
   "force": false,
-  "site": "https://gwqdm.github.io/gwqbox-site/",
-  "downloadPage": "https://gwqdm.github.io/gwqbox-site/#download",
-  "updateSite": "https://gwqdm.github.io/gwqbox-site/"
+  "site": "https://gwqdm.github.io/gwqvm-site/gwqbox-site/",
+  "downloadPage": "https://gwqdm.github.io/gwqvm-site/gwqbox-site/#download",
+  "updateSite": "https://gwqdm.github.io/gwqvm-site/gwqbox-site/"
 }
